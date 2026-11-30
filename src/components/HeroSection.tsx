@@ -18,9 +18,9 @@ const HeroSection = () => {
 
       <div className="container relative z-10 mx-auto px-6 pt-28 pb-16">
         <div className="max-w-5xl">
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-7xl font-serif font-semibold text-primary-foreground leading-[1.1] mb-6 animate-fade-in">
-            {t("hero.title").split("\n").map((line, i, arr) => (
-              <span key={i}>{line}{i < arr.length - 1 && <br />}</span>
+          <h1 className="text-[1.875rem] sm:text-5xl md:text-6xl lg:text-7xl xl:text-7xl font-serif font-semibold text-primary-foreground leading-[1.1] mb-6 animate-fade-in">
+            {t("hero.title").split("\n").map((line, i) => (
+              <span key={i} className="block [text-wrap:balance]">{line}</span>
             ))}
           </h1>
           <p className="max-w-3xl text-lg md:text-xl text-primary-foreground/75 font-sans font-light leading-relaxed mb-10 animate-fade-in" style={{ animationDelay: "0.2s", opacity: 0 }}>
