@@ -126,7 +126,9 @@ cp ~/Desktop/Ontrí\ Advisory/Диагностическая\ карта/process
 git add public/audit/index.html && git commit -m "Update audit form" && git push
 ```
 
-## Текущий статус (обновлено 25.11.2026)
+## Текущий статус (обновлено 30.11.2026)
+
+- **Заголовок первого экрана без Title Case на RU и NL** (30.11.2026, решение Оли): «Масштабируйте бизнес / без расширения команды», «Schaal uw bedrijf / zonder uw team uit te breiden». EN оставлен как был. Перед этим смотрели замену шрифтов (Spectral, Source Serif, Noto Serif Display и др.) и фона первого экрана (чистый синий, зерно): Оля оставила Cormorant и волны. Сравнения лежат локально в `.impeccable/fontcompare/` (не в git).
 
 - **Видимость в AI-поиске** (25.11.2026, задеплоено): `public/llms.txt` (короткая сводка для AI: кто такая Оля, услуги, кейсы, ссылки; только факты, уже утверждённые на сайте), в `robots.txt` явно разрешены AI-боты (OAI-SearchBot, GPTBot, Claude-SearchBot, ClaudeBot, PerplexityBot, Google-Extended и др.), в Person на /olya/ и /olya/ru/ добавлен `knowsAbout`. Проверка 25.11: по «Olya Perova» и «Ontrí Advisory» поиск ничего не находит. Главная остаётся React SPA: AI-краулеры видят только title и JSON-LD, без текста (кандидат на пререндер). Bing Webmaster Tools подключён 25.11.2026 (импорт из GSC под личным Google-аккаунтом Оли, sitemap принят, 5 страниц отправлены вручную; на индексе Bing работают ChatGPT search и Copilot, раздел AI Performance показывает цитирования). Профиль на Clutch (бесплатный, на модерации): https://clutch.co/profile/ontr-advisory.
 

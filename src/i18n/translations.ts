@@ -153,7 +153,7 @@ export const translations: Record<Language, Record<string, string>> = {
     "nav.book": "Plan een gesprek",
 
     // Hero
-    "hero.title": "Schaal Uw Bedrijf\nZonder Uw Team Uit Te Breiden",
+    "hero.title": "Schaal uw bedrijf\nzonder uw team uit te breiden",
     "hero.subtitle": "We nemen de processen van uw team door, bepalen waar AI tijd en geld bespaart en voeren de beste oplossing in.",
     "hero.cta": "Plan een kennismaking",
     "hero.ctaCheck": "Check waar AI loont · 3 min",
@@ -288,7 +288,7 @@ export const translations: Record<Language, Record<string, string>> = {
     "nav.book": "Записаться",
 
     // Hero
-    "hero.title": "Масштабируйте Бизнес\nБез Расширения Команды",
+    "hero.title": "Масштабируйте бизнес\nбез расширения команды",
     "hero.subtitle": "Разбираем процессы вашей команды, находим, где AI сэкономит часы и деньги, и внедряем лучшее решение.",
     "hero.cta": "Записаться на встречу",
     "hero.ctaCheck": "Где AI окупится у вас · 3 минуты",
